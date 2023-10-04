@@ -10,7 +10,7 @@ Os servidores buscam uma solução em software para ter um maior controle sobre 
 O software, a ser implementado, deve monitorar o status das chaves, como "onde está?", "foi devolvida?", etc...
 
 ## [1.3 Visão geral](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#13-vis%C3%A3o-geral)
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+Este documento descreve os detalhes sobre as características do software Controle de Chaves a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 
 # [2. Posição](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#2-posi%C3%A7%C3%A3o)
 ## [2.1 Oportunidade de Negócios](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#21-oportunidade-de-neg%C3%B3cios)
