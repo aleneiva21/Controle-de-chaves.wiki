@@ -3,7 +3,7 @@
 Este documento tem como objetivo organizar e estabelecer um controle das chaves da instituição.
 
 ## [1.2 Escopo](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#12-escopo)
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento das chaves da instituição, facilitando a logística de retirada e reposição das chaves na guarita da instituição.
 
 A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 
