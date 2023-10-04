@@ -1,6 +1,6 @@
 # [1. Introdução](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#1-introdu%C3%A7%C3%A3o)
 ## [1.1 Propósito](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#11-prop%C3%B3sito)
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+Este documento tem como objetivo organizar e estabelecer um controle das chaves da instituição.
 
 ## [1.2 Escopo](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#12-escopo)
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
