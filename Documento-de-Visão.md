@@ -14,9 +14,9 @@ Este documento descreve os detalhes sobre as características do software Contro
 
 # [2. Posição](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#2-posi%C3%A7%C3%A3o)
 ## [2.1 Oportunidade de Negócios](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#21-oportunidade-de-neg%C3%B3cios)
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+A forma como se dá o controle e organização das chaves, principalmente na instituição atualmente, não se adequa às necessidades dos servidores. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 
-Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação de retirada das chaves por determinada pessoal cadastrada no sistema.
 
 ## [2.2 Instrução do problema](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#22-instru%C3%A7%C3%A3o-do-problema)
 | O problema seria  | Controle das Chaves |
