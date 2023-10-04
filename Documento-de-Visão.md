@@ -5,9 +5,9 @@ Este documento tem como objetivo organizar e estabelecer um controle das chaves 
 ## [1.2 Escopo](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#12-escopo)
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento das chaves da instituição, facilitando a logística de retirada e reposição das chaves na guarita da instituição.
 
-Os servidores buscam uma solução em software para ter um maior controle sobre as chaves da instituição, sendo que, deve possuir como característica fundamental a .
+Os servidores buscam uma solução em software para ter um maior controle sobre as chaves da instituição, sendo que, deve possuir como característica fundamental a usabilidade.
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+O software, a ser implementado, deve monitorar o status das chaves, como "onde está?", "foi devolvida?", etc...
 
 ## [1.3 Visão geral](https://github.com/mcsaa/nome_projeto/wiki/Documento-de-Visao#13-vis%C3%A3o-geral)
 Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
