@@ -37,13 +37,13 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 # 3 Descrições da parte interessada e do usuário
 ## 3.1 Resumo da parte interessada
 | Nome                        | Descrição      | Responsabilidade   |
-| :---                        |     :---:      |          ---: |
+| :---                        |     :---:      |    :---:    |
 | Equipe de desenvolvimento   | Estudantes do Instituto Federal de Ciência e Tecnologia do Piauí - IFPI | Desenvolver e Implementar o software. |
 | Equipe de Gestão de Projeto | Estudantes do Instituto Federal de Ciência e Tecnologia do Piauí da Disciplina de APS. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.     |
 | Clientes                    | Alunos e Servidores do IFPI Campus Angical | Utilizar as chaves de forma organizada. |
 
 ## 3.2 Principais necessidades da parte interessada
 | Necessidade  | Prioridade     | Interesses    | Solução atual  | Solução proposta |
-| :---         |     :---:      |          ---: |       ---:|       ---:|
+| :---         |     :---:      |     :---:     |      :---:     |      :---:       |
 | Identificar a posse das chaves  | Alta | Manter o controle sobre sobre a movimentação das chaves | Método manual e ineficiente, utilizando escrita no papel | Exercer uma gerência mais eficiente das chaves com o auxílio de um software com maior confiabilidade que o método atual. |
-| Notificar sobre a reposição das chaves | Alta |       |           |           |
+| Notificar sobre a reposição das chaves | Alta | Notificar os responsáveis para devolver as chaves | É registrado a retirada da chave mas não possuem uma forma digital de alertar sobre a devolução das chaves | Os responsáveis receberam uma notificação no e-mail avisando sobre pendência das chaves. |
