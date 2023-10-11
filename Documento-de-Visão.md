@@ -32,4 +32,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | o(a) | Controle-de-chaves é uma aplicação Web |
 | que | faz o controle e organiza as chaves da instituição, mantendo os responsáveis cientes da importância da organização da instituição |
 | diferente do | método tradicional feito manualmente registrado apenas no papel |
-| nosso produto | é um alternativa gratuita e funcional para o problema existente. |
+| nosso produto | é uma alternativa gratuita e funcional para o problema existente. |
