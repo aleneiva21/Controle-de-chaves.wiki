@@ -26,9 +26,10 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | e uma boa solução seria | Criar uma aplicação web para ter o controle da situação        |
 
 ## 2.3 Instrução de posição do produto
-| Para | Description |
+| Para | os Alunos e Servidores |
 | --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
+| que | List all *new or modified* files |
+| o(a) | Show file differences that **haven't been** staged |
+| que | List all *new or modified* files |
+| diferente do | Show file differences that **haven't been** staged |
+| nosso produto | Show file differences that **haven't been** staged |
