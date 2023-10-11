@@ -33,3 +33,11 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | que | faz o controle e organiza as chaves da instituição, mantendo os responsáveis cientes da importância da organização da instituição |
 | diferente do | método tradicional feito manualmente registrado apenas no papel |
 | nosso produto | é uma alternativa gratuita e funcional para o problema existente. |
+
+# 3 Descrições da parte interessada e do usuário
+## 3.1 Resumo da parte interessada
+| Nome                        | Descrição      | Responsabilidade   |
+| :---                        |     :---:      |          ---: |
+| Equipe de desenvolvimento   | Estudantes do Instituto Federal de Ciência e Tecnologia do Piauí - IFPI | Desenvolver e Implementar o software. |
+| Equipe de Gestão de Projeto | Estudantes do Instituto Federal de Ciência e Tecnologia do Piauí da Disciplina de APS. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.     |
+| Clientes                    | Alunos e Servidores do IFPI Campus Angical | Utilizar as chaves de forma organizada. |
