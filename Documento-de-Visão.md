@@ -28,8 +28,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 2.3 Instrução de posição do produto
 | Para | os Alunos e Servidores |
 | --- | --- |
-| que | List all *new or modified* files |
-| o(a) | Show file differences that **haven't been** staged |
+| que | necessitam de uma ferramenta para o controle das chaves |
+| o(a) | Controle-de-chaves é uma aplicação Web |
 | que | List all *new or modified* files |
 | diferente do | Show file differences that **haven't been** staged |
 | nosso produto | Show file differences that **haven't been** staged |
