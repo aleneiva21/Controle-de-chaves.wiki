@@ -24,3 +24,11 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | que afeta         |  Alunos e servidores     |
 | cujo o impacto é  | Perda de aula, falta de manutenção e limpeza       |
 | e uma boa solução seria | Criar uma aplicação web para ter o controle da situação        |
+
+## 2.3 Instrução de posição do produto
+| Para | Description |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
