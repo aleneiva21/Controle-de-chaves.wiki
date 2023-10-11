@@ -30,6 +30,6 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | --- | --- |
 | que | necessitam de uma ferramenta para o controle das chaves |
 | o(a) | Controle-de-chaves é uma aplicação Web |
-| que | List all *new or modified* files |
-| diferente do | Show file differences that **haven't been** staged |
-| nosso produto | Show file differences that **haven't been** staged |
+| que | faz o controle e organiza as chaves da instituição, mantendo os responsáveis cientes da importância da organização da instituição |
+| diferente do | método tradicional feito manualmente registrado apenas no papel |
+| nosso produto | é um alternativa gratuita e funcional para o problema existente. |
