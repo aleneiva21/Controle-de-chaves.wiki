@@ -22,3 +22,5 @@
     ●US01 - Cadastro de quem pegou as chaves e de quem devolveu
     ●US01 - Servidores tem a copia das chaves
     ●US01 - Acesso a chave do laborátorio
+# Valor agregado
+    ● Vai ter o cadastro das chaves e vai saber com quem está a chave e também vai saber quem não devolveu.
