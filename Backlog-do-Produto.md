@@ -14,7 +14,7 @@
 
 # Planejamento da Release
 
-## Release 01 - Visualizar os boletins Aluno
+## Release 01 - Posse das chaves
 
 # Histórias
     ●US01 - saber com está a chave
