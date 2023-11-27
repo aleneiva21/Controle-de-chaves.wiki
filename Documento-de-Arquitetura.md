@@ -6,5 +6,6 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 # 2. Visão dos Casos de Uso
 # 3. Visão Lógica
 ## 3.1 Diagrama de Classes
-![Cópia do Cópia do aula1 copia 3 drawio](https://github.com/aleneiva21/Controle-de-chaves/assets/144693855/25f55ad8-6fce-44c1-a8e7-fa2d76d94ae0)
+![Diagrama 2](https://github.com/aleneiva21/Controle-de-chaves/assets/144694258/8811df44-0a58-4e15-b222-fae929fd9af6)
+
 
