@@ -43,8 +43,12 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 **Classe**: Posse
 
 **Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
- ● Criar um objeto usuário com os dados com os dados repassados.
- ● Criar um objeto chave com os dados repassados.
- ● Verificar se o usuário existe
- ● Verificar se a chave está disponivel
- ● Verificar autorização do usuário para posse da chave
+ ● Criar um objeto usuário com os dados com os dados repassados.  
+
+ ● Criar um objeto chave com os dados repassados.  
+
+ ● Verificar se o usuário existe  
+
+ ● Verificar se a chave está disponivel  
+
+ ● Verificar autorização do usuário para posse da chave  
