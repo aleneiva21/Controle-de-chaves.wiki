@@ -14,7 +14,6 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 |    |  | 10   |
 |   | | 10   |
 |   |  | 10   |
-# 
 |   | | 10   |
 
 # 2.2 Descrições de Casos de Uso
@@ -31,5 +30,5 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 # 3. Visão Lógica
 ## 3.1 Diagrama de Classes
 ![Diagrama 2](https://github.com/aleneiva21/Controle-de-chaves/assets/144694258/8811df44-0a58-4e15-b222-fae929fd9af6)
-
+# 3.2 Colaboração entre Classes
 
