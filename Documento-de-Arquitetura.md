@@ -14,6 +14,7 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 |    |  | 10   |
 |   | | 10   |
 |   |  | 10   |
+# 
 |   | | 10   |
 
 # 2.2 Descrições de Casos de Uso
