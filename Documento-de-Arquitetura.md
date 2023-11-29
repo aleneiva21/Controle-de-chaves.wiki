@@ -31,4 +31,15 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 ## 3.1 Diagrama de Classes
 ![Diagrama 2](https://github.com/aleneiva21/Controle-de-chaves/assets/144694258/8811df44-0a58-4e15-b222-fae929fd9af6)
 # 3.2 Colaboração entre Classes
+  ● O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
 
+**Classe Posse**
+
+![gaf](https://github.com/aleneiva21/Controle-de-chaves/assets/144693855/8bec4e45-0b83-4efe-bb0e-994ffb664041)
+
+### 3.2.2 Lógica das Responsabilidades
+
+**Classe**: Posse
+
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
