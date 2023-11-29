@@ -37,19 +37,23 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 **Classe Posse**
 
 ![gaf](https://github.com/aleneiva21/Controle-de-chaves/assets/144693855/8bec4e45-0b83-4efe-bb0e-994ffb664041)
-
 ### 3.2.2 Lógica das Responsabilidades
 
 **Classe**: Posse
 
-**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.  
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+ * Criar um objeto usuário com os dados com os dados repassados.  
 
- ● Criar um objeto usuário com os dados com os dados repassados.  
+ * Criar um objeto chave com os dados repassados.  
 
- ● Criar um objeto chave com os dados repassados.  
+ * Verificar se o usuário existe  
 
- ● Verificar se o usuário existe  
+ * Verificar se a chave está disponivel  
 
- ● Verificar se a chave está disponivel  
+ * Verificar autorização do usuário para posse da chave  
 
- ● Verificar autorização do usuário para posse da chave  
+**Responsabilidade**: emberto() - Listar as chaves não devolvidas.
+ * Verificar as posses sem data de devolução
+ * Criar uma lista de posses em abertos 
+ * Exibir os dados dos usuários e das chaves da lista de posses em abertos
+
