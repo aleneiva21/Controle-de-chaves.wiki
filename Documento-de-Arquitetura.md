@@ -8,13 +8,11 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 # 2.1 Atores de Casos de Uso
 | identificador | historia | Pontuação |
 | :---         |     :---:      |          ---: |
-|   | |10  |
-|    ||10    |
-|   |   | 10   |
-|    |  | 10   |
-|   | | 10   |
-|   |  | 10   |
-|   | | 10   |
+| Servidor administrador  | O servidor administrador vai pesquisa a chave e gerenciar o cadastro das chaves |10  |
+| Diretor | O diretor irá gerenciar a organização das chaves |10 |
+| Sistema | O sistema vai cadastrar a posse das chaves e registrar com quem está a chave | 10   |
+| Servidor   | O servidor irá notificar as entregas atrasadas  | 10   |
+| Vigilante  | O vigilante irá ter o controle das chaves | 10   |
 
 # 2.2 Descrições de Casos de Uso
 | identificador | historia | Pontuação |
