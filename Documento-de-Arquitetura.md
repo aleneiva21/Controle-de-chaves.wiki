@@ -17,13 +17,9 @@ Este documento tem como objetivo documentar os aspectos relacionados às visões
 # 2.2 Descrições de Casos de Uso
 | identificador | historia | Pontuação |
 | :---         |     :---:      |          ---: |
-| US01  | |10  |
-| US02    ||10    |
-| US03   |   | 10   |
-| US04   |  | 10   |
-| US05   | | 10   |
-| US06   |  | 10   |
-| US07   | | 10   |
+| Pesquisar e Gerenciar Chaves  |pesquisa e gerencia chaves, incluindo adição, atualização e remoção no sistema. |10  |
+|   Cadastrar Posse das Chaves    | cadastra a posse das chaves em tempo real, mantendo informações atualizadas sobre a localização das chaves.|10    |
+| Registrar Entregas Atrasadas   |  Notificações alerta sobre entregas atrasadas, acionando medidas corretivas.  | 10   |
 
 # 3. Visão Lógica
 ## 3.1 Diagrama de Classes
